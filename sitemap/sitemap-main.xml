@@ -2,24 +2,24 @@
 <urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd http://www.google.com/schemas/sitemap-image/1.1 http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://static.tcrouzet.com/series/</loc>
-    <lastmod>2026-12-12T18:20:32+01:00</lastmod>
+    <lastmod>2026-12-14T11:51:28+01:00</lastmod>
     <image:image>
-      <image:loc>https://static.tcrouzet.com/images_tc/2026/12/2026-12-12-081814.jpeg</image:loc>
+      <image:loc>https://static.tcrouzet.com/images_tc/2026/12/orange.jpeg</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://static.tcrouzet.com/blog/</loc>
-    <lastmod>2026-12-12T18:20:32+01:00</lastmod>
+    <lastmod>2026-12-14T11:51:28+01:00</lastmod>
     <image:image>
-      <image:loc>https://static.tcrouzet.com/images_tc/2026/12/2026-12-12-081814.jpeg</image:loc>
+      <image:loc>https://static.tcrouzet.com/images_tc/2026/12/orange.jpeg</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://static.tcrouzet.com/</loc>
-    <lastmod>2026-12-13T19:51:54+01:00</lastmod>
+    <lastmod>2026-12-14T11:51:52+01:00</lastmod>
   </url>
   <url>
     <loc>https://static.tcrouzet.com/archives/</loc>
-    <lastmod>2026-12-13T19:51:54+01:00</lastmod>
+    <lastmod>2026-12-14T11:51:52+01:00</lastmod>
   </url>
 </urlset>
