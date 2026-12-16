@@ -1,6 +1,13 @@
 <?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd http://www.google.com/schemas/sitemap-image/1.1 http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://static.tcrouzet.com/2026/12/16/publier-ne-pas-soumettre/</loc>
+    <lastmod>2026-12-16T09:33:27+01:00</lastmod>
+    <image:image>
+      <image:loc>https://static.tcrouzet.com/images_tc/2026/12/couv-only.jpeg</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://static.tcrouzet.com/2026/12/14/maths-vs-literary/</loc>
     <lastmod>2026-12-14T12:23:07+01:00</lastmod>
     <image:image>
@@ -1925,7 +1932,7 @@
   </url>
   <url>
     <loc>https://static.tcrouzet.com/2024/02/10/une-nouvelle-en-un-clic/</loc>
-    <lastmod>2024-04-30T08:24:30+02:00</lastmod>
+    <lastmod>2026-12-15T19:25:14+01:00</lastmod>
     <image:image>
       <image:loc>https://static.tcrouzet.com/images_tc/2024/02/crewAI.jpeg</image:loc>
     </image:image>
