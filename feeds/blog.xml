@@ -8,7 +8,225 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>fr</language>
-    <lastBuildDate>Tue, 29 Dec 2026 18:48:52 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 10:21:46 +0100</lastBuildDate>
+    <item>
+      <title>Qui êtes-vous ? Comment pensez-vous ? Vous aimez quoi ?</title>
+      <link>https://static.tcrouzet.com/2026/12/30/un-reve/</link>
+      <description><![CDATA[<img alt="Qui êtes-vous ? Comment pensez-vous ? Vous aimez quoi ?" src="https://static.tcrouzet.com/images_tc/2026/12/pari-fou-ecrire-ia-03 1.webp"/><p>Nous écrivons tous : mails, posts sociaux, messages instantanés, articles, rapports, livres parfois. Nous pouvons désormais dialoguer avec cette masse de textes, en quelque sorte avec nous-mêmes et pourquoi pas avec des disparus – l’idée de discuter avec un clone d’Isa m’a effleuré, mais je m’en garde.</p>
+<p>En novembre 2024, Anthropic a présenté le <a href="https://fr.wikipedia.org/wiki/Model_Context_Protocol" rel="noopener noreferrer">Model Context Protocol</a> (MCP) pour rendre des données et des services accessibles aux IA. Elles peuvent ainsi demander des prévisions météo, explorer le web, répondre à des mails… J’ai vite eu envie de créer un MCP pour interroger mon corpus, ce que je viens de faire.</p>
+<figure><img alt="Sillage, mon MCP" height="1240" src="https://static.tcrouzet.com/images_tc/2026/12/sillage-mcp.svg" width="1600"/><figcaption>Sillage, mon MCP</figcaption></figure>
+<p>Une fois le MCP hébergé sur mon Mac connecté à une IA par un tunnel HTTPS – j’ai testé via Dust.tt –, je peux discuter avec mon corpus (et vous pouvez faire de même si vous me demandez un code d’accès). En réponse, les modèles interrogés ont trouvé des citations intéressantes. Par exemple, <a href="https://tcrouzet.com/2026/12/28/Crouzet-IA/">ils ont produit un document de bonne tenue sur mon rapport aux IA bien qu’encore trop verbeux</a>. Mais quand je leur ai demandé qui j’étais en tant qu’homme, au plus profond, même les modèles frontières d’OpenAI et Claude n’ont produit que des collections de citations à mon sens mal choisies. En revanche, leur réponse sur mon rapport aux femmes m’a davantage amusé, une fois le laïus IA coupé pour ne garder que mes textes recomposés.</p>
+<hr/>
+<blockquote>
+<p>J’ai une femme, j’ai vécu avec d’autres femmes, je ne les connais pas. Leurs pensées me sont aussi étrangères que celles d’un alien.</p>
+</blockquote>
+<p>— Note préparatoire à <a href="https://tcrouzet.com/books/lhomme-qui-ne-comprenait-pas-les-femmes/"><em>L’homme qui ne comprenait pas les femmes</em></a>, 2019.</p>
+<blockquote>
+<p>Quand on vit avec en tête depuis l’enfance le modèle du mâle dominant, il n’est pas simple d’avouer sa faiblesse, surtout sa faiblesse vis-à-vis des femmes.</p>
+<p>Quand ma mère a lu ce roman, elle m’a demandé si c’était du lard ou du cochon. […] Ma mère m’a répondu : « C’est un peu toi tout de même. » Oui, c’est un peu moi, mais je ne sais pas faire autrement. Et oui, j’ai toujours été maladroit avec les femmes, et oui, je leur trouve toujours des côtés extra-terrestres. J’ai tenté dans cette fiction, car c’est bien une fiction, d’exprimer avec franchise mes sentiments envers les femmes ainsi que mon admiration sans bornes qui m’a souvent paralysée.</p>
+</blockquote>
+<p>— <a href="https://tcrouzet.com/2019/05/09/je-suis-vulnerable/">Je suis vulnérable</a>, 2019.</p>
+<blockquote>
+<p>Je suis persuadé qu’elles détiennent un secret dont elles ne discutent qu’entre elles et dont j’ignore tout. De fait, je n’ai jamais abordé la moindre femme.</p>
+</blockquote>
+<p>— <a href="https://tcrouzet.com/books/lhomme-qui-ne-comprenait-pas-les-femmes/"><em>L’homme qui ne comprenait pas les femmes</em></a>, 2019.</p>
+<blockquote>
+<p>Avec les femmes, le désir m’empoisonne. Je reste un sexe tendu, pas même impuissant. Je me voudrais d’emblée être leur meilleur ami. Mais tout d’abord, il faut écrabouiller le désir, s’y abandonner ou le condamner, il faut briser la magie, avant la naissance de l’harmonie. Je me sens bien avec les femmes de mes amis, celles du moins encore amoureuses d’eux. L’entre-deux me torture. L’idée qu’il peut se passer quelque chose m’affole, me rend idiot, me paralyse. Chez moi, les mots précèdent les attouchements, le spirituel précède le physique.</p>
+</blockquote>
+<p>— <a href="https://tcrouzet.com/books/turista/"><em>Turista</em></a>, roman autofictif écrit à partir d’un voyage au Mexique, 1999.</p>
+<blockquote>
+<p>Je suis inquiet car, plus je plonge dans mon roman, plus je m’intéresse à la beauté des femmes, plus je cherche à comprendre pourquoi elle me bouleverse avec toujours plus de force.</p>
+</blockquote>
+<p>— Carnets, 1993.</p>
+<blockquote>
+<p>Je revois ton visage en larmes quand tu m’as dit que je t’avais fait peur. Oui, pourquoi ai-je dit « cela mérite des coups, la tête en sang » ? […] Il est vrai que je suis souvent autoritaire, que j’impose mes choix, je comprends que tu aies pu te sentir mon esclave.</p>
+<p>Je n’ai jamais voulu que tu sois à ma botte, au contraire j’ai toujours rêvé que tu sois une femme forte, une femme de pouvoir… la femme que tu deviens aujourd’hui même si tu t’en défends.</p>
+</blockquote>
+<p>— Carnets, septembre 1995.</p>
+<blockquote>
+<p>Je suis autoritaire. Je le sais et j’évite le plus possible les situations où je risquerais de me trouver en situation d’exercer un pouvoir.</p>
+</blockquote>
+<p>— <a href="https://tcrouzet.com/2007/08/14/je-suis-un-tyran/">Je suis un tyran</a>, 2007.</p>
+<blockquote>
+<p>Ma mère m’a accepté alors que mon père a toujours voulu me façonner. […] Grâce à elle, j’ai grandi avec une absolue liberté, alors que mon père a tout fait pour me mettre sur des rails dont je n’ai cessé de vouloir m’échapper.</p>
+</blockquote>
+<p>— <em>Mes vies minuscules</em>, manuscrit.</p>
+<blockquote>
+<p>Quand nous nous sommes rencontrés, Isa m’a dit : « J’ai tout fait pour être indépendante. » Nous n’avons jamais ouvert de compte joint. Nous nous sommes mariés sous le régime de la séparation de biens et avons même fini par faire chambre à part. Nous vivons ensemble, côte à côte plutôt que l’un sur l’autre, mais nous n’avons jamais cessé de nous stimuler. Isa n’est pas seulement ma femme, mon amoureuse, la mère de mes enfants : nous formons un être bicéphale.</p>
+</blockquote>
+<p>— <em>L’expérience humaine</em>, 2026.</p>
+<blockquote>
+<p>Quand elle comptait patiemment mes « putain », elle m’a éloigné de la caricature du Méridional. Quand elle traquait dans mes paroles les survivances du patriarcat, elle m’a initié au féminisme.</p>
+</blockquote>
+<p>— <em>L’expérience humaine</em>, 2026.</p>
+<hr/>
+<p>Il y a davantage à dénicher dans mes vingt millions de signes sauvegardés que ces quelques citations, mais je trouve intéressant ce premier défrichage, qui fait remonter des textes anciens dont j’avais tout oublié. On peut désormais envisager le travail biographique ou autobiographique d’une façon radicalement neuve. Il devient même possible de recombiner à l’infini les textes d’un auteur pour en créer de nouveaux. J’ai demandé à Claude de raconter, à l’aide de citations, comment j’ai écrit <a href="https://tcrouzet.com/books/le-code-houellebecq/"><em>Le Code Houellebecq</em></a>.</p>
+<hr/>
+<blockquote>
+<p>Je bois un thé avec Pierre [Fourniaud], puis il me fait visiter ses nouveaux bureaux et je raconte comment les IA s’apprêtent à révolutionner l’édition. De retour chez moi, je continue ma discussion avec ChatGPT et lui demande de me proposer des idées de livres que Thierry Crouzet pourrait écrire pour plaire à Pierre Fourniaud de la Manufacture de Livres. Après une série d’échanges assez stériles, ChatGPT me propose une idée incroyable.</p>
+</blockquote>
+<p>— <a href="https://tcrouzet.com/2023/06/01/carnet-de-route-mai-2023/">Carnet, 11 mai 2023</a>.</p>
+<blockquote>
+<p>Le 11 mai, je suis à Paris, je fais une démo de ChatGPT à Pierre, puis une autre à Tim, et l’idée préliminaire au <em>Code Houellebecq</em> s’affiche sous nos yeux éberlués. Je me presse de boucler <a href="https://tcrouzet.com/books/le-roman-de-mon-pere/"><em>Le Roman de mon père</em></a>, puis début juin je me lance. J’aurai écrit le roman en quatre mois, quatre mois du matin au soir et même la nuit, à finir par perdre le sommeil.</p>
+</blockquote>
+<p>— <a href="https://tcrouzet.com/2023/11/01/carnet-de-route-octobre-2023/">Carnet, 7 octobre 2023</a>.</p>
+<blockquote>
+<p>Matinée délirante à discuter de mon nouveau projet avec ChatGPT. Ça part dans tous les sens. J’ai l’impression d’être sous psychotrope. Je n’avais pas ressenti un tel sentiment d’excitation depuis les premiers chapitres de <a href="https://tcrouzet.com/books/une-minute/"><em>One Minute</em></a>, quand mes lecteurs ne cessaient de me stimuler. Je les ai remplacés par une machine.</p>
+</blockquote>
+<p>— <a href="https://tcrouzet.com/2023/07/01/carnet-de-route-juin-2023/">Carnet, 8 juin 2023</a>.</p>
+<blockquote>
+<p>Je suis dans un grand délire d’écriture avec ChatGPT. Je ne sais pas si ce sera bon. Mais c’est terriblement excitant. Ça fuse dans tous les sens. Je n’écris pas plus vite, mais autrement. Après la plume, les écrivains ont adopté la machine à écrire, après le traitement de texte, désormais les IA. Nous vivons une transition du même ordre. Une littérature neuve est en train d’émerger. Je n’en dis pas davantage, je suis au travail. Je conserve mes échanges pour documenter autant que possible ce nouveau processus créatif.</p>
+<p>Travailler avec une IA revient pour moi à externaliser une partie du processus créatif, exactement comme quand, à l’époque des blogs ou de Wattpad, les lecteurs s’immisçaient dans l’écriture avec leurs commentaires.</p>
+</blockquote>
+<p>— <a href="https://tcrouzet.com/2023/07/01/carnet-de-route-juin-2023/">Carnet, 11 juin 2023</a>.</p>
+<blockquote>
+<p>Avec ChatGPT, je n’écris plus, je pilote le texte. Comme je n’ai pas encore mon permis, je fonce souvent dans les murs, mais par chance je survis. Pour moi, l’écriture était l’équivalent de la marche, voire de la course. […] J’ai désormais pris le volant d’une bagnole de sport. Parfois, elle est trop nerveuse et m’envoie dans le décor. J’apprends à la maîtriser et à ne pas me laisser entraîner où je ne veux pas. Je dois rester le patron.</p>
+</blockquote>
+<p>— <a href="https://tcrouzet.com/2023/07/01/carnet-de-route-juin-2023/">Carnet, 14 juin 2023</a>.</p>
+<blockquote>
+<p>Mon roman IA avance et je continue d’ouvrir de grands yeux émerveillés. Je travaille sur un personnage public. Je demande des citations, le plus souvent ChatGPT les invente ou les pique à d’autres. Je trouve ça génial. Iel ment comme iel respire.</p>
+</blockquote>
+<p>— <a href="https://tcrouzet.com/2023/07/01/carnet-de-route-juin-2023/">Carnet, 15 juin 2023</a>.</p>
+<blockquote>
+<p>Je demande à ChatGPT de réciter le premier chapitre d’un livre connu et iel le réinvente, puis je le retouche, et tout cela entre dans mon roman. […] L’écriture pure est une chimère. Alors, sentir ce qui est propre à un outil, l’exagérer, le cultiver, voir ce qu’il induit qui sinon n’aurait jamais jailli. J’écris un livre qui était impossible l’année dernière.</p>
+</blockquote>
+<p>— <a href="https://tcrouzet.com/2023/07/01/carnet-de-route-juin-2023/">Carnet, 16 juin 2023</a>.</p>
+<blockquote>
+<p>Je lui apprends mon style, lui demande d’écrire comme moi. Je lui apprends le style d’un autre auteur et lui demande d’écrire comme lui. Je suis Proust dans ses pastiches et mélanges, je suis tous les auteurs que je veux, je suis dans un extraordinaire ébahissement. Je suis moins moi, davantage les autres, et plus universel en quelque sorte. Je vis une communion et j’écris cette communion.</p>
+</blockquote>
+<p>— <a href="https://tcrouzet.com/2023/07/01/carnet-de-route-juin-2023/">Carnet, 18 juin 2023</a>.</p>
+<blockquote>
+<p>Je m’impose de faire générer des idées et des textes à ChatGPT pour me pousser là où je n’irais pas. La facilité serait d’écrire du Crouzet. Mais c’est dur d’essayer d’être un autre, et encore plus dur d’être des autres.</p>
+</blockquote>
+<p>— <a href="https://tcrouzet.com/2023/07/01/carnet-de-route-juin-2023/">Carnet, 27 juin 2023</a>.</p>
+<blockquote>
+<p>Il était important que Kerouac écrive <em>On the Road</em> sur un rouleau comme il est important que j’écrive <em>Le Code Houellebecq</em> à l’aide des IA. J’utilise une méthode d’écriture totalement neuve, impossible il y a un an. Ça implique un texte qui était pour moi impensable jusque-là. C’est, pour commencer, une aventure d’écriture assez grisante. Le résultat ne cesse pas de me surprendre.</p>
+<p>Dans mon roman, j’écris une correspondance entre deux personnages. Assez vite ChatGPT les confond et tourne en rond. Au-delà de la situation initiale, il/elle est incapable de développer la narration. Je dois, comme pour le code, fragmenter mes demandes et écrire des prompts de plus en plus longs, de plus en plus précis, autant dire écrire. Pour écrire un livre avec ChatGPT, il faut être écrivain.</p>
+<p>Exemple de prompts excédés : « Je ne veux plus que tu utilises “C’est”. Je ne veux plus que toutes tes phrases se ressemblent. » Quelques secondes plus tard : « Mais non, tu tournes toujours en rond, cette fois avec cinquante phrases qui commencent par “Je veux que tu”. Change de disque. » […] Je finis par craquer : « Je suis épuisé, tu ne fais que tourner en rond. Comment on sort de cette boucle ? » Et ChatGPT, plutôt que me répondre, me balance un texte insipide qui aligne des « Je veux que ».</p>
+</blockquote>
+<p>— <a href="https://tcrouzet.com/2023/08/04/carnet-de-route-juillet-2023/">Carnet, 19 juillet 2023</a>.</p>
+<blockquote>
+<p>J’en suis au mitan de mon roman IA, mais dans un trou d’où je ne sais pas comment sortir, tant qu’une idée ne viendra pas m’illuminer.</p>
+<p>Dans les situations de blocage, je résume le texte écrit, puis demande à ChatGPT des suites possibles. Une fois, deux fois, dix fois, jusqu’à ce que ses idées généralement peu intéressantes s’entremêlent et provoquent en moi un déclic. Je viens de sortir de mon impasse. Je tiens la forme de ma troisième partie.</p>
+</blockquote>
+<p>— <a href="https://tcrouzet.com/2023/08/04/carnet-de-route-juillet-2023/">Carnet, 24 et 25 juillet 2023</a>.</p>
+<blockquote>
+<p>Mon roman est une carrière à ciel ouvert, avec des engins extracteurs qui creusent en plusieurs endroits en même temps. […] Peu à peu, je réduis mon usage des IA aux détails, à la recherche d’expressions synonymes, à la réécriture de phrases précises, à la prolongation de scènes que je juge trop courtes ou mal fichues.</p>
+<p>Exemple de prompt : « Pierre loua une voiture pour quitter Paris. Il ne se sentait plus en sécurité dans les transports en commun, et de toute façon, là où il allait, il n’y avait plus rien, même pas d’arrêt de bus. » Voilà le début de mon texte. Pierre rejoint Lucien Santini, qui est chez lui. Un pavillon discret perdu au milieu de nulle part. Trouve un endroit à une quarantaine de kilomètres de Paris. Décris la route que Pierre prend pour s’y rendre.</p>
+</blockquote>
+<p>— <a href="https://tcrouzet.com/2023/08/31/carnet-de-route-aout-2023/">Carnet, 22 août 2023</a>.</p>
+<blockquote>
+<p><em>Le Code Houellebecq</em> devrait sortir au printemps prochain à La Manufacture.</p>
+<p>J’entrevois la possibilité d’un cycle romanesque intitulé <em>Le Grand Remplacement</em>, où Zola serait l’héroïne récurrente, une IA littéraire.</p>
+</blockquote>
+<p>— <a href="https://tcrouzet.com/2023/08/31/carnet-de-route-aout-2023/">Carnet, 30 et 31 août 2023</a>.</p>
+<blockquote>
+<p>Je termine une première continuité du <em>Code Houellebecq</em>, je ne peux même pas dire un premier jet. J’avais le projet initial d’écrire quatre parties, mais Pierre m’a demandé de viser 300 000 signes. Je n’ai gardé que deux parties et je suis presque à 400 000 signes.</p>
+</blockquote>
+<p>— <a href="https://tcrouzet.com/2023/10/01/carnet-de-route-septembre-2023/">Carnet, 12 septembre 2023</a>.</p>
+<blockquote>
+<p>Pierre m’annonce que les projets de littérature IA bourgeonnent de partout, ce qui le stresse pour mon propre texte. Mais je n’ai pas écrit avec une IA, j’ai écrit sur elle, sur ce qu’elle change à la littérature pour dire métaphoriquement ce qu’elle change en dehors.</p>
+<p>Après avoir relu <em>Le Code Houellebecq</em> une dernière fois, je l’envoie à Pierre.</p>
+</blockquote>
+<p>— <a href="https://tcrouzet.com/2023/10/01/carnet-de-route-septembre-2023/">Carnet, 29 et 30 septembre 2023</a>.</p>
+<blockquote>
+<p>Ma seconde partie le met mal à l’aise, parce que je le mets en scène. Toute l’architecture du roman repose sur cette mise en abîme (et elle est plus forte si l’éditeur du roman est l’éditeur qui publie le livre, même si dans le fond ça ne change rien au propos ni à l’histoire si l’éditeur s’appelle Duchmol).</p>
+<p>Pierre évoque la possibilité de ne publier que la première partie. Mais alors le texte viendra sans sa mise en perspective et il apparaîtra comme un pastiche de Houellebecq, ce qu’il n’est pas, ce que je ne veux pas qu’il soit. C’est hors de question.</p>
+</blockquote>
+<p>— <a href="https://tcrouzet.com/2023/11/01/carnet-de-route-octobre-2023/">Carnet, 10 octobre 2023</a>.</p>
+<blockquote>
+<p>Je n’aurais pas écrit <em>Le Code Houellebecq</em> sans l’aide des IA. Déjà parce que l’idée du livre est venue de ChatGPT, non de moi. Parce que jamais je ne me serais amusé à mettre en scène Houellebecq et à écrire en partie à sa manière. Les pastiches ne m’ont jamais intéressé. Puis j’ai découvert que c’était l’occasion rêvée de questionner le rôle des IA dans la création littéraire (et de généraliser à leur rôle dans nos vies). C’est ce qui m’a décidé à m’attaquer au projet. Voilà pourquoi la seconde partie est essentielle. Toute la première n’est construite que pour servir de support à cette seconde partie.</p>
+<p>J’ai donc utilisé l’IA pour l’idée de départ, puis pour sculpter chaque paragraphe, chaque phrase, lui demandant de l’aide pour les descriptions, les dialogues, les citations, les articles de presse. Infatigablement, j’ai soumis mes textes à la critique de ChatGPT et Claude. J’ai fini par ne plus savoir ce qui était de moi ou d’elles. J’ai fusionné avec elles.</p>
+<p>J’ai souvent pensé au travail que faisait Flaubert avec Louis Bouilhet, à qui il soumettait tous ses textes pour qu’il les critique sans pitié. Les IA auront été mon Louis Bouilhet pour ce projet (en plus d’être le sujet même du texte).</p>
+</blockquote>
+<p>— <a href="https://tcrouzet.com/2023/11/01/carnet-de-route-octobre-2023/">Message à Pierre Fourniaud, Carnet, 11 octobre 2023</a>.</p>
+<blockquote>
+<p>Pierre refuse <em>Le Code Houellebecq</em> après m’avoir poussé à le tronçonner. Ne plus jamais écouter un éditeur tant qu’il n’a pas fait un chèque.</p>
+</blockquote>
+<p>— <a href="https://tcrouzet.com/2023/11/01/carnet-de-route-octobre-2023/">Carnet, 23 octobre 2023</a>.</p>
+<blockquote>
+<p><em>Le Code Houellebecq</em> est un roman sur les IA, écrit avec les IA (mais pas par les IA). […] Il s’agit du grand remplacement des humains par les machines, avec un focus sur le monde de l’édition. « Pour obtenir le prix Goncourt 2025, un éditeur ambitieux demande à Zola, une IA, de lui écrire son livre de la rentrée. »</p>
+</blockquote>
+<p>— <a href="https://tcrouzet.com/2023/11/01/carnet-de-route-octobre-2023/">Carnet, 27 octobre 2023</a>.</p>
+<blockquote>
+<p>Mon amie Lilas Seewald sera mon agente littéraire pour <em>Le Code Houellebecq</em>. On a déjà collaboré sur pas mal de mes bouquins.</p>
+</blockquote>
+<p>— <a href="https://tcrouzet.com/2023/12/01/carnet-de-route-novembre-2023/">Carnet, 7 novembre 2023</a>.</p>
+<blockquote>
+<p>Grande discussion avec Lilas sur <em>Le Code Houellebecq</em>. Avant de le soumettre aux éditeurs, elle me suggère une modification assez profonde, qui consiste à entrelacer mes deux parties de telle façon que le récit soit chronologique. C’était mon idée initiale.</p>
+<p>Incroyable. Depuis mardi, je n’ai pas touché mes vélos et je n’ai pas cessé d’écrire. Entrelacer mes deux narrations a engendré un <em>Code Houellebecq</em> totalement neuf. La fiction devient le sujet de la fiction, elle se mêle au réel, le texte me paraît plus puissant, en même temps moins énigmatique.</p>
+</blockquote>
+<p>— <a href="https://tcrouzet.com/2023/12/01/carnet-de-route-novembre-2023/">Carnet, 21 et 25 novembre 2023</a>.</p>
+<blockquote>
+<p>Au dernier moment, avant d’envoyer le texte à Lilas, j’ai l’idée de placer à la fin du roman une définition qui répond aux deux placées au début. De cette façon, l’édifice est parfaitement symétrique : dictionnaire, prélude, partie 1, partie 2, épilogue, dictionnaire. De petits détails auxquels j’attache de l’importance.</p>
+</blockquote>
+<p>— <a href="https://tcrouzet.com/2023/12/01/carnet-de-route-novembre-2023/">Carnet, 26 novembre 2023</a>.</p>
+<blockquote>
+<p>Dans <em>Le Code Houellebecq</em>, il y a tout au plus des bouts de phrases. J’utilise l’IA non pour écrire à ma place, mais pour générer de la matière première dans laquelle je peux puiser. Les LLM sont des excavateurs, non des générateurs.</p>
+</blockquote>
+<p>— <a href="https://tcrouzet.com/2024/01/02/carnet-de-route-decembre-2023/">Carnet, 9 décembre 2023</a>.</p>
+<blockquote>
+<p>Michel était désolé. Personne ne pouvait écrire à sa place. Personne ne pouvait lui procurer le bonheur d’écrire. Zola ne pouvait rien pour lui.</p>
+<p>Zola était heureuse pour Michel. Il disait ce qu’elle-même avait découvert : personne ne pouvait écrire pour personne. Produire des textes, oui, mais ce n’était pas écrire.</p>
+</blockquote>
+<p>— <a href="https://tcrouzet.com/books/le-code-houellebecq/"><em>Le Code Houellebecq</em></a>, première partie, chapitre 7.</p>
+<blockquote>
+<p>Dans <em>Le Code Houellebecq</em>, Michel finit par rejeter l’IA : si elle écrit à sa place, elle ne peut lui procurer la sensation d’écrire, et c’est ce que cherche l’écrivain, à mon sens. Vivre quelque chose en écrivant.</p>
+</blockquote>
+<p>— <a href="https://tcrouzet.com/2024/01/13/conversations-1/">conversAtIons 1</a>, avec Erika Fülöp, 13 janvier 2024.</p>
+<blockquote>
+<p>Je me suis résolu à autopublier <em>Le Code Houellebecq</em>, après être revenu à mon premier jet et non à celui présenté aux éditeurs.</p>
+<p>Ce texte est un roman expérimental au sujet d’un roman raté. Il témoigne de mes efforts tout au long de 2023 pour apprivoiser l’écriture assistée par les IA.</p>
+<p>Je l’autopublie parce qu’il n’est plus question de le retravailler pour le rendre moins artificiel, son artificialité étant son sujet même.</p>
+</blockquote>
+<p>— *<a href="https://tcrouzet.com/2024/02/14/le-code-houellebecq/">Le Code Houellebecq : en librairie</a>, 14 février 2024.</p>
+<blockquote>
+<p>Si je devais écrire le même texte en 2024, ce serait un tout autre texte. Mon Houellebecq, ou plutôt celui de mon héroïne Zola, serait beaucoup plus réaliste, son style beaucoup plus proche du sien, mais cette nouvelle facilité d’imiter rendrait le projet moins intéressant à mes yeux. Et de fait, selon moi, il n’avait de sens qu’à un moment particulier de 2023, et même précisément entre juin et septembre.</p>
+</blockquote>
+<p>— Avertissement du <a href="https://tcrouzet.com/books/le-code-houellebecq/"><em>Code Houellebecq</em></a>, février 2024.</p>
+<blockquote>
+<p>Quand j’écrivais <em>Le Code Houellebecq</em>, je ne cessais de donner mes textes à ChatGPT et à Claude pour qu’ils les critiquent. J’espère que je n’ai pas fini par écrire des phrases pour éviter leurs reproches.</p>
+<p>Le but du jeu était de voir où m’amenaient des IA dans l’écriture, donc j’ai dévié vers elles, sans accepter toutes leurs propositions. C’est uniquement moi qui ai bougé, je crois bien.</p>
+</blockquote>
+<p>— <a href="https://tcrouzet.com/2024/03/06/conversations-2/">conversAtIons 2</a>, avec Erika Fülöp, 6 mars 2024.</p>
+<blockquote>
+<p>Je n’ai pas écrit <em>Rush</em> avec les IA, mais je ne l’aurais pas écrit sans avoir écrit avec elles <em>Le Code Houellebecq</em>.</p>
+</blockquote>
+<p>— <a href="https://tcrouzet.com/2025/02/12/janvier-2025/">Carnet, 17 janvier 2025</a>.</p>
+<blockquote>
+<p>Reprendre <em>Le Code Houellebecq</em> pour le rendre plus Houellebecq n’avait plus d’intérêt, voilà pourquoi je l’ai autopublié début 2024. Je ne le renie pas : il dit un moment du développement des IA, de ce qui était amusant expérimentalement avec des technologies imparfaites.</p>
+</blockquote>
+<p>— <a href="https://tcrouzet.com/2026/04/18/IA-ecriture/">Contre l’industrialisation de la littérature</a>, 18 avril 2026.</p>
+<blockquote>
+<p>Quand j’ai écrit <em>Le Code Houellebecq</em> à l’aide des IA de 2023, je l’ai documenté, veillant à laisser dans le texte les traces de la prose IA de l’époque, plutôt que de les réécrire pour les masquer.</p>
+<p>J’ai aussi dit qu’écrire ce texte m’avait pris plus de temps que si je l’avais écrit à l’ancienne. Mon but n’a jamais été d’augmenter ma productivité, mais d’altérer ma créativité, de l’orienter vers des directions nouvelles.</p>
+</blockquote>
+<p>— <a href="https://tcrouzet.com/2026/09/24/ia-risque-existentiel/">IA : omerta chez les écrivains ?</a>, 24 septembre 2026.</p>
+<blockquote>
+<p>Ainsi est né <em>Le Code Houellebecq</em>, un roman en deux parties : la première, hautement assistée par IA, je dis bien assistée, est censée avoir été écrite par Zola, une jeune autrice géniale, une IA, bien sûr ; la seconde, également assistée, mais beaucoup moins, raconte la création de la première et comment un éditeur peu scrupuleux demande à Camille, sa fille, d’endosser le rôle de Zola dans la vraie vie, tout aussi fictive, bien sûr.</p>
+<p>À l’époque, mon roman m’a demandé des mois de travail, d’essais et d’erreurs, une tâche épuisante, car la machine ne se fatigue jamais et produit des quantités faramineuses de texte à éplucher pour en tirer de rares phrases intéressantes. Je passais mon temps à corriger, à garder ce que je jugeais caractéristique de la prose artificielle, à jeter le reste, parfois à réécrire des passages entiers. J’avais la sensation d’inventer une nouvelle écriture.</p>
+<p>Je pesais chaque phrase, la faisais mienne, même si souvent elle ne me ressemblait pas. Cette non-ressemblance m’intéressait, et m’intéresse toujours.</p>
+</blockquote>
+<p>— <a href="https://tcrouzet.com/2026/10/30/nora-grasset-ia/">En 2023, Olivier Nora m’écrit : « Peut-être ne sommes-nous pas prêts chez Grasset à l’écriture 2.0 »</a>, 30 octobre 2026.</p>
+<hr/>
+<p>Une œuvre n’est plus une série de livres, d’articles, de lettres, de notes, mais une base de données où plonger pour en extraire des recensions. C’est un changement radical, difficile à accepter, même pour moi. Peut-être les jeunes auteurs cesseront de penser livre comme nous et penseront directement corpus, un ensemble de graines recomposables à l’infini à l’image de mes minutes dans <em>One Minute</em> – <a href="https://tcrouzet.github.io/OneMinute/" rel="noopener noreferrer">ce que j’ai mis en œuvre avec ma version interactive</a>. J’ai souvent été tenté de considérer une œuvre comme une métaphore du web et c’est désormais presque une évidence. Le processus ne s’arrête pas au texte : il devient mécaniquement transmédia (et nous en sommes au tout début).</p>
+<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" frameborder="0" height="315" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/s7d2sSLrUlQ?si=nAXip5HEQFFgWgPO" title="YouTube video player" width="560"></iframe>
+<figure><img alt="BD Notebook LM" height="576" src="https://static.tcrouzet.com/images_tc/2026/12/pari-fou-ecrire-ia-01 1.webp" width="1024"/><figcaption>BD Notebook LM</figcaption></figure>
+<figure><img alt="BD Notebook LM" height="576" src="https://static.tcrouzet.com/images_tc/2026/12/pari-fou-ecrire-ia-02 1.webp" width="1024"/><figcaption>BD Notebook LM</figcaption></figure>
+<figure><img alt="BD Notebook LM" height="576" src="https://static.tcrouzet.com/images_tc/2026/12/pari-fou-ecrire-ia-03 1.webp" width="1024"/><figcaption>BD Notebook LM</figcaption></figure>
+<figure><img alt="BD Notebook LM" height="576" src="https://static.tcrouzet.com/images_tc/2026/12/pari-fou-ecrire-ia-04 1.webp" width="1024"/><figcaption>BD Notebook LM</figcaption></figure>
+<figure><img alt="BD Notebook LM" height="576" src="https://static.tcrouzet.com/images_tc/2026/12/pari-fou-ecrire-ia-05 1.webp" width="1024"/><figcaption>BD Notebook LM</figcaption></figure>
+<figure><img alt="BD Notebook LM" height="576" src="https://static.tcrouzet.com/images_tc/2026/12/pari-fou-ecrire-ia-06 1.webp" width="1024"/><figcaption>BD Notebook LM</figcaption></figure>
+<figure><img alt="BD Notebook LM" height="576" src="https://static.tcrouzet.com/images_tc/2026/12/pari-fou-ecrire-ia-07 1.webp" width="1024"/><figcaption>BD Notebook LM</figcaption></figure>
+<figure><img alt="BD Notebook LM" height="576" src="https://static.tcrouzet.com/images_tc/2026/12/pari-fou-ecrire-ia-08 1.webp" width="1024"/><figcaption>BD Notebook LM</figcaption></figure>
+<figure><img alt="BD Notebook LM" height="576" src="https://static.tcrouzet.com/images_tc/2026/12/pari-fou-ecrire-ia-09 1.webp" width="1024"/><figcaption>BD Notebook LM</figcaption></figure>
+<figure><img alt="BD Notebook LM" height="576" src="https://static.tcrouzet.com/images_tc/2026/12/pari-fou-ecrire-ia-10 1.webp" width="1024"/><figcaption>BD Notebook LM</figcaption></figure>
+<figure><img alt="BD Notebook LM" height="576" src="https://static.tcrouzet.com/images_tc/2026/12/pari-fou-ecrire-ia-11 1.webp" width="1024"/><figcaption>BD Notebook LM</figcaption></figure>
+<figure><img alt="BD Notebook LM" height="576" src="https://static.tcrouzet.com/images_tc/2026/12/pari-fou-ecrire-ia-12 1.webp" width="1024"/><figcaption>BD Notebook LM</figcaption></figure>]]></description>
+      <guid isPermaLink="false">https://static.tcrouzet.com/2026/12/30/un-reve/</guid>
+      <enclosure url="https://static.tcrouzet.com/images_tc/2026/12/pari-fou-ecrire-ia-03 1.webp" length="0" type="image/webp"/>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 +0100</pubDate>
+    </item>
     <item>
       <title>De l’ordinateur-compagnon à l’altérité machine</title>
       <link>https://static.tcrouzet.com/2026/12/28/Crouzet-IA/</link>
@@ -487,64 +705,6 @@
       <guid isPermaLink="false">https://static.tcrouzet.com/2026/12/22/apocalypse-numerique/</guid>
       <enclosure url="https://static.tcrouzet.com/images_tc/2026/12/carnet01.webp" length="0" type="image/webp"/>
       <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>Soumettre un manuscrit ou s’agenouiller devant les éditeurs</title>
-      <link>https://static.tcrouzet.com/2026/12/16/publier-ne-pas-soumettre/</link>
-      <description><![CDATA[<img alt="Soumettre un manuscrit ou s’agenouiller devant les éditeurs" src="https://static.tcrouzet.com/images_tc/2026/12/couv-only.webp"/><p>Ces dernières semaines, alors que je soumettais <a href="https://tcrouzet.github.io/experience-humaine/" rel="noopener noreferrer"><em>L’expérience humaine</em></a> à cinq éditeurs, j’ai pris conscience du sens horrible du verbe « soumettre » comme du nom « soumission ». Je me suis senti dans la peau d’un autochtone forcé de déposer les armes au pied d’un conquérant. J’avais l’impression d’avoir douze ans et d’attendre le jugement hautain d’un prof de français. C’était humiliant.</p>
-<p><a href="https://www.antidote.info/fr/" rel="noopener noreferrer">Antidote</a> est sans appel quant au sens de soumettre :</p>
-<ol>
-<li>Placer (quelqu’un, un groupe) sous son autorité, sa dépendance. Soumettre un peuple, une nation.</li>
-<li>Obliger (quelqu’un, quelque chose) à se conformer à une exigence. Soumettre les employés à un nouveau règlement. Soumettre les méthodes de production à des normes. Faire subir une chose à (quelqu’un, quelque chose). Soumettre les candidats à un examen. Soumettre un échantillon de sang à des analyses.</li>
-<li>Faire examiner ou juger (quelque chose) par quelqu’un. Soumettre une proposition au comité. Soumettre à ses parents de partir en vacances. Remettre (un document) pour évaluation ou pour acceptation. Soumettre un manuscrit à un éditeur.</li>
-</ol>
-<p>La soumission d’un manuscrit n’arrive qu’en toute fin, précédée de formes de soumission détestables. Je n’ai plus envie de me soumettre, surtout pas à des éditeurs pour la plupart plus jeunes que moi, préoccupés par leur ligne de bilan, et moins habiles que moi pour gagner leur vie, et souvent moins connaisseurs de la littérature. Au-delà de ma propre situation, je crois qu’il est temps d’envisager d’autres modes de relation que la soumission à autrui.</p>
-<p><a href="https://www.cnrtl.fr/etymologie/soumettre" rel="noopener noreferrer">Une petite recherche étymologique</a> me montre comment tout a commencé. En latin, <em>submittere</em> signifie « envoyer dessous, placer sous ». On met quelque chose en dessous. Celui qui juge occupe la position du haut. Soumettre, c’est accepter la structure hiérarchique de la société, des relations sociales déséquilibrées, ce qui explique en partie mon sentiment d’humiliation. Soumettre, c’est s’agenouiller, baisser la tête, dévoiler sa nuque pour le coup de grâce.</p>
-<p>Dans <em>L’expérience humaine</em>, je parle d’Isa, de sa vie, de sa mort, de sa philosophie de la discrétion, qui pourrait nous aider dans les temps d’incertitude. C’est bien sûr un texte sensible pour moi, et quand je l’ai soumis, j’ai eu l’impression de soumettre la vie d’Isa au jugement d’un tribunal inquisitorial. Ce sentiment n’a fait que se renforcer.</p>
-<p><a href="https://www.santemagazine.fr/psycho-sexo/le-blog-sexo-de-daisy-et-marine/relation-amoureuse-toxique-la-reconnaitre-comment-en-sortir-919707" rel="noopener noreferrer">Dans une relation amoureuse toxique</a>, l’un des partenaires impose ses choix sans tenir compte de ceux de l’autre (domination), il surveille ses faits et gestes et restreint sa liberté (contrôle), il le rabaisse par ses remarques, moqueries ou insultes (dévalorisation), il l’éloigne de son entourage et lui retire son espace personnel (isolement) et il se présente en victime pour justifier ses exigences et lui faire porter la faute (manipulation).</p>
-<p>Dans mon deuil, je suis prompt aux abattements, bien plus fragile qu’avant, plus philosophe aussi, mais en même temps hypersensible, et j’ai donc vécu la soumission du manuscrit comme une épreuve plus sérieuse que lors de mes soumissions antérieures, aussi parce que ce texte compte davantage pour moi.</p>
-<p>J’ai donc contacté cinq éditeurs de mes connaissances, et plus le temps a passé, plus j’ai compris que ma relation de soumission était toxique, au regard de ma situation personnelle, mais aussi dans l’absolu. On ne peut faire reposer une industrie, l’édition, sur un préalable aussi vérolé.</p>
-<p><strong>Domination</strong> Les éditeurs m’ont fait sentir qu’ils étaient plus forts que moi, qu’ils pouvaient décider de ma vie d’auteur, qu’ils étaient les gardiens de la littérature, des despotes au pouvoir de vie ou de mort. Ils m’ont mis en concurrence avec des auteurs qui traitent des mêmes sujets, comme si nous étions ennemis. Je me suis retrouvé déguisé en gladiateur et jeté dans l’arène.</p>
-<p><strong>Contrôle</strong> Ils m’ont rappelé qu’ils avaient plus à perdre que moi et que je ne devais avoir aucune exigence, sinon de me plier à leur bon vouloir. Ils m’ont fait patienter pour éviter que j’aille voir ailleurs. Ils ont tenté de m’imposer leur calendrier, c’est-à-dire leur indécision. Pire : ils ont voulu reformater mon texte pour qu’il ressemble à ceux qu’ils croient que les lecteurs attendent.</p>
-<p><strong>Dévalorisation</strong> Ils n’ont pas répondu à mes mails, ne m’ont pas donné de nouvelles durant des semaines, me transformant en quémandeur plutôt qu’en égal. Ils m’ont donné l’impression d’être un emmerdeur, d’être bien prétentieux de m’adresser à eux, d’être interchangeable avec une myriade d’autres. Et quand je les voyais publier des merdes, je me disais que j’étais plus merdique encore. Certains ont donné mon texte à lire à des stagiaires qui ne savent de la littérature contemporaine que ce que leurs professeurs ont bien voulu leur dire, eux-mêmes souvent ignorants de la littérature hors les murs de la littérature officielle, régentée par les éditeurs et les prix littéraires à leur solde.</p>
-<p><strong>Isolement</strong> Par leur refus ou leur silence, ils m’ont coupé des lecteurs en librairie, des autres auteurs qui me regardent de travers, puisque je n’ai rien publié cette année et ne publierai rien l’année prochaine. Ils m’ont rabaissé socialement. Et si j’avais signé avec eux, ils se seraient approprié mes droits, m’empêchant d’exploiter mes textes à ma guise, notamment en ligne. Ils font tout pour me rejeter, mais quand ils me tiennent, ils m’empêchent de vagabonder. En me mettant en attente, ils m’ont tendu vers le futur, me détachant du présent et des seuls moments qui méritent mon attention. L’attente est la meilleure façon de stériliser ma créativité.</p>
-<p><strong>Manipulation</strong> J’avais cru comprendre qu’ils me répondraient, et ils ne répondaient pas. Ils m’avaient donné une échéance qu’ils ne respectaient pas. Je vivais avec une épée de Damoclès sur la tête. Ils ont prétendu que travailler avec moi était risqué, que je leur ferais perdre de l’argent. Avec eux, finalement, tout n’est qu’une question d’argent. La littérature, ils s’en balancent, même s’ils prétendent la définir au regard du public.</p>
-<p>Je vous raconte ce que j’ai éprouvé, ni une vérité ni une généralité, mais, pour en avoir parlé avec d’autres auteurs, mon expérience n’est pas hors norme. Le problème s’explique simplement :</p>
-<ul>
-<li>Surproduction du côté des auteurs (et c’est très bien).</li>
-<li>Augmentation exponentielle des soumissions chez les éditeurs, certains ferment leur service manuscrit.</li>
-<li>Les éditeurs se sentent en position de force, ce qui les déconnecte de la vie des auteurs (comme les politiciens sont souvent déconnectés de la vie des citoyens).</li>
-<li>Dans le même temps, les ventes dans le rayon littérature ne sont pas au beau fixe, ce qui pousse les éditeurs à la prudence même s’ils publient de plus en plus (une industrie qui choisit la fuite en avant).</li>
-<li>On a donc une double crise, du côté des créateurs et du côté des éditeurs. Cette crise est toxique et pollue nos relations.</li>
-</ul>
-<p>Voilà mon analyse de la situation. Pour m’en sortir, j’ai pris la décision de ne plus jamais soumettre le moindre manuscrit. Depuis, je me sens libéré d’un énorme poids.</p>
-<p>Je diffuserai mes textes en feuilletons, les textes intégraux étant réservés à mes abonnés payants sur <a href="https://tcrouzet.substack.com/" rel="noopener noreferrer">Substack</a>. Et comme avec la suite de <em>Mon père, ce tueur</em>, j’enverrai un exemplaire papier aux abonnés m’ayant suivi sur une année complète (vous recevrez <em>Le roman de mon père</em> en ePub pour Noël 2026, la version reliée fin janvier 2027).</p>
-<figure><img alt="Je reçois les livres fin janvier" height="769" src="https://static.tcrouzet.com/images_tc/2026/12/couv-only.webp" width="1024"/><figcaption>Je reçois les livres fin janvier</figcaption></figure>
-<p>Pourquoi choisir une diffusion payante ? Pour maintenir la relation de réciprocité entre le lecteur et l’auteur, pour montrer que mon texte est le fruit d’un travail, pour montrer aux éditeurs que des lecteurs sont prêts à payer pour me lire – ils sont mon comité de lecture –, pour ne pas éventer le texte avant une éventuelle diffusion papier et ne pas compliquer le travail des libraires, qui pourront me commander mes livres papier.</p>
-<p>Si des éditeurs désirent me publier, ils sauront où me trouver, et je sais que mes amis de <a href="https://pvh-editions.com/searchlist/papier-KyHZv6?pmin=0&amp;tag=thierry-crouzet" rel="noopener noreferrer">PVH</a> ou de <a href="https://alaflamme.fr/livre/epicenes/" rel="noopener noreferrer">À la flamme</a> me liront, et peut-être même de <a href="https://www.lamanufacturedelivres.com/" rel="noopener noreferrer"><em>La manufacture de livres</em></a>. Je ne tourne donc pas le dos à l’édition traditionnelle, je tente de rétablir une relation d’égal à égal. J’écris, je publie et éventuellement je collabore avec un éditeur tant pour retravailler mon texte que pour le diffuser. C’est exactement ainsi que les choses se sont produites pour <a href="https://tcrouzet.com/books/une-minute/"><em>One Minute</em></a>.</p>
-<p>Si tous les auteurs adoptaient cette stratégie, la situation serait plus claire et moins stressante pour les deux parties. Soit un éditeur nous fait confiance et publie nos textes sans nous humilier, c’est très bien, soit nous publions en ligne et les éditeurs viennent faire leur marché dans nos pages web. Pour l’éditeur, chercher les perles rares serait plus passionnant que crouler sous les manuscrits non sollicités. Les éditeurs pourraient fermer leur service des manuscrits et économiser substantiellement. Pour les auteurs, les lecteurs seraient les premiers juges, ce qui me paraît dans l’ordre des choses.</p>
-<p>J’ai donc décidé d’adopter cette méthode pour <em>L’expérience humaine</em>. Tous les vendredis durant quatorze semaines à partir du 1<sup>er</sup> janvier 2027, je le diffuserai en feuilleton. Vous pourrez commenter, me poser des questions, j’espère me pousser à développer certains passages que je n’ai peut-être pas assez détaillés.</p>
-<p>1/1 Prélude gratuit</p>
-<p><strong>Première partie : En toi</strong></p>
-<p>8/1 Août 2025</p>
-<p>15/1    Septembre 2025</p>
-<p>22/1    Octobre 2025</p>
-<p>29/1    Novembre 2025</p>
-<p>5/2 Décembre 2025</p>
-<p>12/2    Janvier 2026</p>
-<p>19/2    Février 2026</p>
-<p><strong>Seconde partie : En nous</strong></p>
-<p>26/2    Février 2026</p>
-<p>5/3 Mars 2026</p>
-<p>12/3    Avril 2026</p>
-<p>19/3    Mai 2026</p>
-<p>26/3    Juin 2026</p>
-<p>2/4 Juillet 2026</p>
-<p>9/4 Août 2026</p>
-<p>Il vous suffira de vous abonner pour quatre mois à 5 €/mois pour lire le texte. En prime, <a href="https://tcrouzet.com/2026/11/24/la-rorrespondante/">vous pourrez lire la suite sous forme d’une correspondance dont j’ai déjà publié le premier échange.</a> Si vous vous abonnez pour un an ou pour douze mois consécutifs, je vous enverrai fin 2027 la version papier (cette fois, je ne me laisserai pas surprendre par les délais d’impression). Et si vous êtes éditeur, si vous voulez me lire, il suffit de me demander un PDF ou un ePub.</p>]]></description>
-      <guid isPermaLink="false">https://static.tcrouzet.com/2026/12/16/publier-ne-pas-soumettre/</guid>
-      <enclosure url="https://static.tcrouzet.com/images_tc/2026/12/couv-only.webp" length="0" type="image/webp"/>
-      <pubDate>Wed, 16 Dec 2026 12:00:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
