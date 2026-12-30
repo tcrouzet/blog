@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>fr</language>
-    <lastBuildDate>Wed, 30 Dec 2026 10:21:46 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 10:26:46 +0100</lastBuildDate>
     <item>
       <title>Qui êtes-vous ? Comment pensez-vous ? Vous aimez quoi ?</title>
       <link>https://static.tcrouzet.com/2026/12/30/un-reve/</link>
@@ -60,7 +60,7 @@
 </blockquote>
 <p>— <em>L’expérience humaine</em>, 2026.</p>
 <hr/>
-<p>Il y a davantage à dénicher dans mes vingt millions de signes sauvegardés que ces quelques citations, mais je trouve intéressant ce premier défrichage, qui fait remonter des textes anciens dont j’avais tout oublié. On peut désormais envisager le travail biographique ou autobiographique d’une façon radicalement neuve. Il devient même possible de recombiner à l’infini les textes d’un auteur pour en créer de nouveaux. J’ai demandé à Claude de raconter, à l’aide de citations, comment j’ai écrit <a href="https://tcrouzet.com/books/le-code-houellebecq/"><em>Le Code Houellebecq</em></a>.</p>
+<p>J’imagine qu’il y a davantage à dénicher dans mes vingt millions de signes sauvegardés que ces quelques citations, mais je trouve intéressant ce premier défrichage, qui fait remonter des textes anciens dont j’avais tout oublié. On peut désormais envisager le travail biographique ou autobiographique d’une façon radicalement neuve. Il devient même possible de recombiner à l’infini les textes d’un auteur pour en créer de nouveaux. J’ai demandé à Claude de raconter, à l’aide de citations, comment j’ai écrit <a href="https://tcrouzet.com/books/le-code-houellebecq/"><em>Le Code Houellebecq</em></a>.</p>
 <hr/>
 <blockquote>
 <p>Je bois un thé avec Pierre [Fourniaud], puis il me fait visiter ses nouveaux bureaux et je raconte comment les IA s’apprêtent à révolutionner l’édition. De retour chez moi, je continue ma discussion avec ChatGPT et lui demande de me proposer des idées de livres que Thierry Crouzet pourrait écrire pour plaire à Pierre Fourniaud de la Manufacture de Livres. Après une série d’échanges assez stériles, ChatGPT me propose une idée incroyable.</p>
@@ -209,7 +209,7 @@
 </blockquote>
 <p>— <a href="https://tcrouzet.com/2026/10/30/nora-grasset-ia/">En 2023, Olivier Nora m’écrit : « Peut-être ne sommes-nous pas prêts chez Grasset à l’écriture 2.0 »</a>, 30 octobre 2026.</p>
 <hr/>
-<p>Une œuvre n’est plus une série de livres, d’articles, de lettres, de notes, mais une base de données où plonger pour en extraire des recensions. C’est un changement radical, difficile à accepter, même pour moi. Peut-être les jeunes auteurs cesseront de penser livre comme nous et penseront directement corpus, un ensemble de graines recomposables à l’infini à l’image de mes minutes dans <em>One Minute</em> – <a href="https://tcrouzet.github.io/OneMinute/" rel="noopener noreferrer">ce que j’ai mis en œuvre avec ma version interactive</a>. J’ai souvent été tenté de considérer une œuvre comme une métaphore du web et c’est désormais presque une évidence. Le processus ne s’arrête pas au texte : il devient mécaniquement transmédia (et nous en sommes au tout début).</p>
+<p>Une œuvre n’est plus une série de livres, d’articles, de lettres, de notes, mais une base de données où plonger pour en extraire des recensions. C’est un changement profond, difficile à accepter, même pour moi. Peut-être les jeunes auteurs cesseront de penser livre comme nous et penseront directement corpus, un ensemble de graines recomposables à l’infini à l’image de mes minutes dans <em>One Minute</em> – <a href="https://tcrouzet.github.io/OneMinute/" rel="noopener noreferrer">ce que j’ai mis en œuvre avec ma version interactive</a>. J’ai souvent été tenté de considérer une œuvre comme une métaphore du web et c’est désormais presque une évidence. Le processus ne s’arrête pas au texte : il devient mécaniquement transmédia (et nous en sommes au tout début).</p>
 <iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" frameborder="0" height="315" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/s7d2sSLrUlQ?si=nAXip5HEQFFgWgPO" title="YouTube video player" width="560"></iframe>
 <figure><img alt="BD Notebook LM" height="576" src="https://static.tcrouzet.com/images_tc/2026/12/pari-fou-ecrire-ia-01 1.webp" width="1024"/><figcaption>BD Notebook LM</figcaption></figure>
 <figure><img alt="BD Notebook LM" height="576" src="https://static.tcrouzet.com/images_tc/2026/12/pari-fou-ecrire-ia-02 1.webp" width="1024"/><figcaption>BD Notebook LM</figcaption></figure>
